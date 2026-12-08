@@ -1,1 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+<title>ابحاث البكالوريا — مساعد المصادر والتلخيص</title>
+<meta name="description" content="ابحاث البكالوريا: اكتب موضوعك، وخُد مخطط بحث ونقاط أساسية كل واحدة مربوطة بمصدر حقيقي تقدر تفتحه، وملخص جاهز للنسخ.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230e7c66'/%3E%3Cpath d='M11.5 8h9a1.5 1.5 0 0 1 1.5 1.5V25l-6-4.2L10 25V9.5A1.5 1.5 0 0 1 11.5 8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#topic">تخطَّ إلى الموضوع</a>
 
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M11.5 8h9a1.5 1.5 0 0 1 1.5 1.5V25l-6-4.2L10 25V9.5A1.5 1.5 0 0 1 11.5 8z" fill="#fff"/></svg>
+      </span>
+      <span class="brand__text">
+        <strong>ابحاث البكالوريا</strong>
+        <small>مساعد المصادر والتلخيص</small>
+      </span>
+    </a>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع الليلي" aria-pressed="false">
+      <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero">
+    <h1>ابحث بذكاء، واقتبس من مصدر حقيقي.</h1>
+    <p class="hero__sub">اكتب موضوعك، وترجع لك خطة بحث ونقاط أساسية كل واحدة مربوطة بمصدر تقدر تفتحه، وملخص جاهز للنسخ. مفيش اقتباس مخترع: أي جملة مالها مصدر بتتعلّم إنها غير موثّقة.</p>
+    <ul class="hero__tags" aria-label="ما الذي تحصل عليه">
+      <li>مخطط بحث</li>
+      <li>6–10 نقاط بمصادر</li>
+      <li>ملخص + Word</li>
+    </ul>
+  </section>
+
+  <form id="searchForm" class="card form" novalidate>
+    <div class="field">
+      <label class="field__label" for="topic">الموضوع</label>
+      <textarea id="topic" name="topic" rows="3" maxlength="300" placeholder="مثال: أثر وقت بداية المدرسة على نوم المراهقين وتحصيلهم الدراسي" required></textarea>
+      <div class="chips" id="examples" aria-label="أمثلة سريعة">
+        <button type="button" class="chip" data-topic="أثر وقت بداية المدرسة على نوم المراهقين وتحصيلهم الدراسي">وقت بداية المدرسة والنوم</button>
+        <button type="button" class="chip" data-topic="تأثير وسائل التواصل الاجتماعي على تركيز الطلاب في المرحلة الثانوية">السوشيال ميديا والتركيز</button>
+        <button type="button" class="chip" data-topic="الذكاء الاصطناعي في التعليم: الفرص والمخاطر على طلاب الثانوية">الذكاء الاصطناعي في التعليم</button>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="field">
+        <label class="field__label" for="subject">المادة</label>
+        <select id="subject">
+          <option>عام / غير محدد</option>
+          <option>English</option>
+          <option>اللغة العربية</option>
+          <option>الرياضيات</option>
+          <option>الفيزياء</option>
+          <option>الكيمياء</option>
+          <option>الأحياء</option>
+          <option>العلوم المتكاملة</option>
+          <option>التاريخ</option>
+          <option>الجغرافيا</option>
+          <option>الفلسفة والمنطق</option>
+          <option>علم النفس والاجتماع</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="field__label" for="grade">الصف</label>
+        <select id="grade">
+          <option>أولى ثانوي</option>
+          <option>تانية ثانوي</option>
+          <option selected>تانية بكالوريا</option>
+          <option>ثالثة ثانوي</option>
+          <option>جامعي</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="field__label" id="langLabel">لغة النتيجة</span>
+      <div class="segmented" role="radiogroup" aria-labelledby="langLabel" id="langGroup">
+        <button type="button" class="seg is-active" role="radio" aria-checked="true" data-lang="ar">العربية</button>
+        <button type="button" class="seg" role="radio" aria-checked="false" data-lang="en">English</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="field__label" for="srcCount">عدد المصادر المطلوب: <b id="srcCountOut">8</b></label>
+      <input id="srcCount" type="range" min="6" max="10" step="1" value="8">
+    </div>
+
+    <button class="btn btn--primary" type="submit" id="goBtn">
+      <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.8 15.8 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>ابدأ البحث</span>
+    </button>
+
+    <p class="hint" id="modeHint"></p>
+  </form>
+
+  <details class="card settings" id="settings">
+    <summary>
+      <span class="settings__label">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M14.2 3.8a5.4 5.4 0 0 0-4.6 8.2l-6 6V21h3v-2.2h2.2v-2.2h2.2l1.2-1.2a5.4 5.4 0 0 0 6.4-7.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16.4" cy="7.6" r="1.3" fill="currentColor"/></svg>
+        مفتاح Gemini
+      </span>
+      <span class="pill" id="keyState">مفيش مفتاح</span>
+    </summary>
+    <div class="settings__body">
+      <p class="settings__note">المفتاح بيتحفظ في المتصفح ده بس (localStorage)، ومش بيتبعت لأي حد غير جوجل. تقدر تمسحه في أي وقت.</p>
+      <div class="key-row">
+        <input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="الصق المفتاح هنا (AIza…)" aria-label="مفتاح Gemini">
+        <button class="btn btn--ghost" type="button" id="saveKey">حفظ</button>
+        <button class="btn btn--ghost" type="button" id="clearKey">مسح</button>
+      </div>
+      <p class="settings__note">مش عندك مفتاح؟ <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">هات مفتاح مجاني من <span class="ltr">Google AI Studio</span></a> في دقيقة.</p>
+    </div>
+  </details>
+
+  <section id="status" class="status" hidden aria-live="polite"></section>
+  <section id="results" class="results" hidden aria-live="polite"></section>
+
+  <section class="card ethics">
+    <h2>الأداة دي بتعمل إيه بالظبط</h2>
+    <p>بتجمع مصادر حقيقية من البحث، وتلخصها، وتقترح مخطط. مش بتسلّم بحث جاهز باسمك. الكتابة النهائية وأسلوبك أنت، والمصادر كلها مفتوحة قدامك تراجعها بنفسك.</p>
+  </section>
+
+  <footer class="foot">
+    <p>ابحاث البكالوريا — نسخة تجريبية. المصادر بتتأكد من نتائج البحث مش من ذاكرة النموذج.</p>
+  </footer>
+</main>
+
+<script src="config.js"></script>
+<script src="demo-data.js"></script>
+<script src="docx.js"></script>
+<script src="gemini.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
