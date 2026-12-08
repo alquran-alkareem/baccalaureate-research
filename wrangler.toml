@@ -1,0 +1,11 @@
+name = "baccalaureate-research-api"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+# مفتاح Gemini ما ينفعش يتحفظ هنا. استخدم:
+#   npx wrangler secret put GEMINI_API_KEY
+#
+# اختياري: اقفل الـ CORS على موقعك بعد ما تعرف رابطه.
+# [vars]
+# ALLOWED_ORIGIN = "https://USERNAME.github.io"
+# GEMINI_MODEL = "gemini-2.5-flash"
